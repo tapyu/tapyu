@@ -163,11 +163,11 @@ Opus                     3,928 lines         ███████████�
 
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#44](https://github.com/InovaFiscaliza/appAnalise/pull/44) in [InovaFiscaliza/appAnalise](https://github.com/InovaFiscaliza/appAnalise)
-2. ❌ Closed PR [#42](https://github.com/InovaFiscaliza/appAnalise/pull/42) in [InovaFiscaliza/appAnalise](https://github.com/InovaFiscaliza/appAnalise)
-3. 💪 Opened PR [#43](https://github.com/InovaFiscaliza/appAnalise/pull/43) in [InovaFiscaliza/appAnalise](https://github.com/InovaFiscaliza/appAnalise)
-4. 🗣 Commented on [#496](https://github.com/TorchDSP/torchsig/issues/496#issuecomment-6829183983) in [TorchDSP/torchsig](https://github.com/TorchDSP/torchsig)
-5. 💪 Opened PR [#497](https://github.com/TorchDSP/torchsig/pull/497) in [TorchDSP/torchsig](https://github.com/TorchDSP/torchsig)
+1. ❗ Opened issue [#2260](https://github.com/wimpysworld/deb-get/issues/2260) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+2. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+3. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+4. ❗ Opened issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+5. ℹ️ Labeled issue [#2261](https://github.com/wimpysworld/deb-get/issues/2261) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
 <!--END_SECTION:activity-->
 
 ### Latest Youtube Video 📺
