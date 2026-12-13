@@ -163,11 +163,11 @@ Opus                     3,928 lines         ███████████�
 
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. ❗ Opened issue [#2260](https://github.com/wimpysworld/deb-get/issues/2260) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
-2. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+1. 🚀 Published release [First functional release of the Scintillation Data collection](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.0.0) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+2. ❗ Opened issue [#2260](https://github.com/wimpysworld/deb-get/issues/2260) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
 3. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
-4. ❗ Opened issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
-5. ℹ️ Labeled issue [#2261](https://github.com/wimpysworld/deb-get/issues/2261) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+4. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+5. ❗ Opened issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
 <!--END_SECTION:activity-->
 
 ### Latest Youtube Video 📺
