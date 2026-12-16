@@ -163,11 +163,11 @@ Opus                     3,928 lines         ███████████�
 
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [First functional release of the Scintillation Data collection](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.0.0) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
-2. ❗ Opened issue [#2260](https://github.com/wimpysworld/deb-get/issues/2260) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
-3. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
-4. ℹ️ Labeled issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
-5. ❗ Opened issue [#2262](https://github.com/wimpysworld/deb-get/issues/2262) in [wimpysworld/deb-get](https://github.com/wimpysworld/deb-get)
+1. 🚀 Published release [v1.0.2: Clean legacy files](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.0.2) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+2. 🎉 Merged PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+3. ℹ️ Assigned PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+4. 💪 Opened PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+5. 🚀 Published release [v1.0.1: Abort recordings that stop receiving samples](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.0.1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
 <!--END_SECTION:activity-->
 
 ### Latest Youtube Video 📺
