@@ -85,28 +85,28 @@ I work in the area of <b>GNSS signal processing</b>, and I especially focus on t
 
 ### Wakatime stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C252%20hrs%2048%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C341%20hrs%2051%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-170%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-223%20hrs%2018%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1187 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-🌆 Daytime                2929 commits        █████████░░░░░░░░░░░░░░░░   37.90 % 
-🌃 Evening                2416 commits        ████████░░░░░░░░░░░░░░░░░   31.26 % 
-🌙 Night                  1197 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.49 % 
+🌞 Morning                1204 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.24 % 
+🌆 Daytime                3006 commits        ██████████░░░░░░░░░░░░░░░   38.06 % 
+🌃 Evening                2466 commits        ████████░░░░░░░░░░░░░░░░░   31.22 % 
+🌙 Night                  1223 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.48 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   1293 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.73 % 
-Tuesday                  1327 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.17 % 
-Wednesday                1331 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.22 % 
-Thursday                 1347 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.43 % 
-Friday                   1099 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.22 % 
-Saturday                 716 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.26 % 
-Sunday                   616 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
+Monday                   1322 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.74 % 
+Tuesday                  1378 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.45 % 
+Wednesday                1352 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.12 % 
+Thursday                 1382 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.50 % 
+Friday                   1115 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.12 % 
+Saturday                 714 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.04 % 
+Sunday                   636 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
 ```
 
 
@@ -114,51 +114,44 @@ Sunday                   616 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TeX                      10 hrs 30 mins      ████████████████░░░░░░░░░   63.44 % 
-HTML                     1 hr 33 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.42 % 
-Markdown                 1 hr 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.85 % 
-CSS                      48 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
-YAML                     46 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
+Bash                     25 mins             ████████████░░░░░░░░░░░░░   48.49 % 
+Other                    18 mins             █████████░░░░░░░░░░░░░░░░   34.74 % 
+TOML                     8 mins              ████░░░░░░░░░░░░░░░░░░░░░   16.72 % 
+Python                   0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 🔥 Editors: 
-VS Code                  11 hrs 53 mins      ██████████████████░░░░░░░   71.79 % 
-Claude Code              4 hrs 40 mins       ███████░░░░░░░░░░░░░░░░░░   28.21 % 
+Claude Code              29 mins             ██████████████░░░░░░░░░░░   56.50 % 
+VS Code                  22 mins             ███████████░░░░░░░░░░░░░░   43.50 % 
 
 🐱‍💻 Projects: 
-usrp-x310                7 hrs 4 mins        ███████████░░░░░░░░░░░░░░   42.70 % 
-main                     4 hrs 45 mins       ███████░░░░░░░░░░░░░░░░░░   28.74 % 
-tapyu.github.io          2 hrs 40 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.15 % 
-code-anatel-axis4        1 hr 55 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
-how_to_use_dvc           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.54 % 
-
-💻 Operating System: 
-Linux                    16 hrs 34 mins      █████████████████████████   100.00 % 
+usrp-x310                35 mins             █████████████████░░░░░░░░   68.27 % 
+Registro de programa Rube16 mins             ████████░░░░░░░░░░░░░░░░░   31.73 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 5 mins (48.84%)
+⏱ AI Coding Time: 52 mins (99.94%)
 
-✍️ 3,244 lines written by AI, 307 lines written by hand (91.35% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 3,537,549 Input Tokens, 450,621 Output Tokens
+🔤 228,649 Input Tokens, 30,458 Output Tokens
 
-💵 $44.00 Estimated AI Cost This Week
+💵 $3.61 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 156 AI Prompts
+🧠 3 AI Sessions, 11 AI Prompts
 
-Opus                     3,928 lines         █████████████████████████   100.00 % 
+Opus                     0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 91.35% of written lines came from AI
-📄 Detailed Prompter — average 691 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 9.85% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 155 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/10/2026 21:53:48 UTC
+ Last Updated on 23/12/2026 19:49:37 UTC
 <!--END_SECTION:waka-->
 
 ### Recent GitHub Activity
