@@ -74,7 +74,7 @@ I work in the area of <b>GNSS signal processing</b>, and I especially focus on t
 
 <details>
     <summary><b>Some nice stats</b></summary>
-    <ul> <img src="https://github-readme-activity-graph.vercel.app/graph?username=tapyu&theme=react-dark" />
+    <ul> <img src="https://github-readme-activity-graph-seven-sand.vercel.app/graph?username=tapyu&theme=react-dark" />
     <h3>GitHub Performance</h3>
     <table>
         <tr>
