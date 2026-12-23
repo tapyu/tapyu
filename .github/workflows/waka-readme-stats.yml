@@ -11,13 +11,36 @@ jobs:
     runs-on: ubuntu-latest
     environment: waka-readme-stats
     steps:
-      - uses: anmol098/waka-readme-stats@master
+      # Since November 2026 WakaTime refuses API keys for reads and wants an
+      # OAuth access token. anmol098/waka-readme-stats still sends the secret as
+      # ?api_key=, so we run its code from source and send it as ?access_token=.
+      # WAKATIME_API_KEY must hold the personal OAuth token (waka_tok_...).
+      - uses: actions/checkout@v4
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          SHOW_PROFILE_VIEWS: "False"
-          SHOW_TIMEZONE: "False"
-          SHOW_UPDATED_DATE: "True"
-          SHOW_LANGUAGE_PER_REPO: "False"
-          SHOW_LOC_CHART: "False"
-          SHOW_SHORT_INFO: "False"
+          repository: anmol098/waka-readme-stats
+          ref: f3a05a90cddf436185171f5c2d91af3478fc10c3
+          path: waka-readme-stats
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install and patch waka-readme-stats
+        working-directory: waka-readme-stats
+        run: |
+          pip install -r requirements.txt
+          sed -i 's/?api_key=/?access_token=/' sources/manager_download.py
+          grep -q '?access_token=' sources/manager_download.py
+          mkdir -p sources/assets
+          git config --global user.name "readme-bot"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Update Readme with Metrics
+        working-directory: waka-readme-stats/sources
+        run: python3 main.py
+        env:
+          INPUT_WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          INPUT_GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          INPUT_SHOW_PROFILE_VIEWS: "False"
+          INPUT_SHOW_TIMEZONE: "False"
+          INPUT_SHOW_UPDATED_DATE: "True"
+          INPUT_SHOW_LANGUAGE_PER_REPO: "False"
+          INPUT_SHOW_LOC_CHART: "False"
+          INPUT_SHOW_SHORT_INFO: "False"
