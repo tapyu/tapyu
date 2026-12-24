@@ -156,11 +156,11 @@ Opus                     0 lines             ░░░░░░░░░░░�
 
 ### Recent GitHub Activity
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.1.0: Run the Python code on UHD 4.6 + Python 3.12](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.1.0) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
-2. 🚀 Published release [v1.0.2: Clean legacy files](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.0.2) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
-3. 🎉 Merged PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
-4. ℹ️ Assigned PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
-5. 💪 Opened PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+1. 🚀 Published release [v2.0.0: Six recordings a night, processed after the last one](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v2.0.0) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+2. 🚀 Published release [v1.1.0: Run the Python code on UHD 4.6 + Python 3.12](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.1.0) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+3. 🚀 Published release [v1.0.2: Clean legacy files](https://github.com/ita-gnss-lab/usrp-x310/releases/tag/v1.0.2) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+4. 🎉 Merged PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
+5. ℹ️ Assigned PR [#1](https://github.com/ita-gnss-lab/usrp-x310/pull/1) in [ita-gnss-lab/usrp-x310](https://github.com/ita-gnss-lab/usrp-x310)
 <!--END_SECTION:activity-->
 
 ### Latest Youtube Video 📺
